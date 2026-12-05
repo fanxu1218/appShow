@@ -8,7 +8,7 @@ fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个�
 dist/
   index.html                 应用展示首页
   apps/manjia/index.html     漫架介绍、真实界面、下载状态与常见问题
-  apps/happyvpn/index.html   HappyVPN 介绍与封测邮件申请
+  apps/happyvpn/index.html   HappyVPN 介绍、内测申请与邀请入口
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
   assets/manjia.css          站点共用的暖白视觉基础与漫架介绍页布局
   assets/home.css            应用目录首页布局和响应式样式
@@ -50,9 +50,9 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ### HappyVPN
 
 - 正式名称为 **HappyVPN**，定位为独立开发的纯鸿蒙网络代理客户端。
-- 所有者于 2026-11-27 确认当前为封闭测试版，未标记为公开上架，不提供公开安装包。
-- 申请邮箱为所有者确认可公开的 `fanxu1218@hotmail.com`；页面通过 `mailto:` 预填主题、设备型号、HarmonyOS 版本和使用场景，访客自行发送。
-- 开发者通过邮件确认测试安排并发出邀请；测试版本有效期和更新方式以邀请说明为准。
+- 公测尚未通过审核，目前仅开放内测。
+- 申请邮箱为 `fanxu1218@hotmail.com`。申请者须提供华为帐号绑定的手机号或邮箱，手机号使用 `区号-电话号码` 格式。
+- 开发者确认内测资格后，申请者使用同一华为帐号打开页面上的华为应用市场内测邀请。内测 QQ 群为 `591507333`。
 - 品牌画面为正式素材的网页排版，不作为应用实拍。文案未宣称与 Shadowrocket 官方存在关联。
 
 ## 增加下一个应用

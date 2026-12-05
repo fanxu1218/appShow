@@ -34,19 +34,14 @@
 .beta-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; align-items: start; }
 .beta-intro h2 { font-size: 49px; }
 .beta-intro > p { font-size: 16px; line-height: 1.9; color: var(--muted); margin-top: 22px; }
-.beta-intro .beta-status { font-size: 13px; margin-top: 17px; }
 .beta-contact { min-width: 0; background: #fcfdff; border: 1px solid #d5deef; border-radius: 18px; padding: 34px; }
 .contact-label { font-size: 13px; color: var(--muted); }
 .contact-email { display: block; font-size: clamp(18px, 2.3vw, 29px); color: var(--accent); letter-spacing: -.5px; font-weight: 600; margin-top: 14px; overflow-wrap: anywhere; }
 .contact-email:hover { text-decoration: underline; text-underline-offset: 5px; }
 .beta-contact > p { font-size: 15px; line-height: 1.9; color: var(--muted); margin-top: 18px; }
-.email-action { width: 100%; font-size: 16px; min-height: 52px; margin-top: 24px; }
-.beta-contact .email-help { font-size: 12px; margin-top: 12px; }
-.beta-steps { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; padding: 24px 0 0; margin: 24px 0 0; gap: 14px; border-top: 1px solid var(--line); counter-reset: beta; }
-.beta-steps li { counter-increment: beta; }
-.beta-steps li::before { content: '0' counter(beta); display: block; color: #7890c0; font-size: 12px; margin-bottom: 10px; }
-.beta-steps strong { display: block; font-size: 14px; font-weight: 600; }
-.beta-steps span { display: block; font-size: 12px; color: var(--muted); line-height: 1.7; margin-top: 7px; }
+.beta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.beta-actions .button { min-height: 48px; padding: 12px 18px; font-size: 14px; }
+.beta-contact .invite-help { font-size: 13px; margin-top: 12px; }
 .happyvpn .faq-section { padding-block: 68px; }
 .happyvpn .faq-section h2 { font-size: 33px; }
 @media (max-width: 1050px) {
@@ -67,7 +62,6 @@
   .vpn-features .section-heading { display: block; }
   .vpn-features .section-heading > p { margin-top: 18px; max-width: 100%; }
   .beta-inner { grid-template-columns: 1fr; gap: 28px; }
-  .beta-intro h2 br { display: none; }
   .contact-email { font-size: 27px; }
 }
 @media (max-width: 640px) {
@@ -96,13 +90,10 @@
   .beta-section { padding-block: 43px; }
   .beta-intro h2 { font-size: 35px; }
   .beta-intro > p { font-size: 15px; margin-top: 16px; }
-  .beta-intro > p br { display: none; }
   .beta-contact { padding: 24px 20px; border-radius: 13px; }
   .contact-email { font-size: clamp(17px, 5.7vw, 26px); }
   .beta-contact > p { font-size: 14px; }
-  .beta-steps { gap: 12px; }
-  .beta-steps strong { font-size: 13px; }
-  .beta-steps span { font-size: 11px; }
+  .beta-actions .button { flex: 1 1 100%; }
   .happyvpn .faq-section { padding-block: 47px; }
   .happyvpn .faq-section h2 { font-size: 29px; }
 }
