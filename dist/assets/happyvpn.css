@@ -201,6 +201,7 @@
 
 .beta-prices dd span { font-size: 14px; font-weight: 500; }
 .beta-intro > .beta-terms { margin-top: 12px; font-size: 13px; line-height: 1.7; }
+.beta-payment-note { align-self: center; color: var(--muted); font-size: 13px; }
 .beta-contact h3 { font-size: 18px; font-weight: 650; }
 
 .beta-community {
@@ -287,6 +288,7 @@
   .vpn-features .feature-columns { gap: 10px; }
   .beta-contact > p { font-size: 14px; }
   .beta-actions .button { flex: 1 1 100%; }
+  .beta-payment-note { width: 100%; text-align: center; }
 }
 
 @media (max-width: 370px) {
