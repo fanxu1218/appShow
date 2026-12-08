@@ -174,36 +174,7 @@
 .beta-intro h2 { font-size: clamp(34px, 4vw, 54px); }
 .beta-intro > p { max-width: 420px; margin-top: 15px; color: var(--muted); font-size: 16px; line-height: 1.9; }
 
-.beta-pricing-title { margin-top: 30px; font-size: 19px; font-weight: 650; }
-
-.beta-prices {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  max-width: 420px;
-  margin: 12px 0 0;
-}
-
-.beta-prices > div {
-  padding: 12px clamp(12px, 2vw, 18px);
-  border: 1px solid #c6d3f0;
-  border-radius: 12px;
-  background: #ffffff90;
-}
-
-.beta-prices dt { color: var(--muted); font-size: 14px; }
-.beta-prices dd {
-  margin: 4px 0 0;
-  color: var(--accent);
-  font-size: clamp(23px, 2.7vw, 31px);
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-
-.beta-prices dd span { font-size: 14px; font-weight: 500; }
-.beta-intro > .beta-terms { margin-top: 12px; font-size: 13px; line-height: 1.7; }
-.beta-payment-note { align-self: center; color: var(--muted); font-size: 13px; }
+.beta-sponsor-title { margin-top: 30px; font-size: 19px; font-weight: 650; }
 .beta-contact h3 { font-size: 18px; font-weight: 650; }
 
 .beta-community {
@@ -290,7 +261,6 @@
   .vpn-features .feature-columns { gap: 10px; }
   .beta-contact > p { font-size: 14px; }
   .beta-actions .button { flex: 1 1 100%; }
-  .beta-payment-note { width: 100%; text-align: center; }
 }
 
 @media (max-width: 370px) {
