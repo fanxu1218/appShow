@@ -97,6 +97,7 @@
   .vpn-preview-top { font-size: 15px; }
   .vpn-preview-top > span:last-child { font-size: 9px; }
   .vpn-preview-bottom { font-size: 21px; }
+  .home .site-header nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 4px; }
   .studio-brand { gap: 9px; }
   .studio-brand img { width: 34px; height: 34px; }
   .studio-brand strong { font-size: 23px; }
