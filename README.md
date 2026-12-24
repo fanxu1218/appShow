@@ -10,6 +10,7 @@ dist/
   apps/manjia/index.html     漫架介绍、真实界面、下载状态与常见问题
   apps/happyvpn/index.html   HappyVPN 介绍与华为应用市场下载入口
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
+  assets/happyvpn-download.js  HappyVPN 扫码下载与鸿蒙应用市场直达
   assets/manjia.css          站点共用的暖白视觉基础与漫架介绍页布局
   assets/home.css            应用目录首页布局和响应式样式
   assets/site.css            原版页面样式，保留历史兼容
@@ -51,6 +52,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 - 正式名称为 **HappyVPN**，定位为独立开发的纯鸿蒙网络代理客户端。
 - [华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket)，目前仅在中国大陆以外的地区上架。
+- 电脑端的下载按钮进入官网扫码区，鸿蒙设备可直接打开应用市场。更换商店链接时需同步更新两页的 `data-appgallery`、下载区直链和 `dist/assets/happyvpn/appgallery.png`，解码核对目标地址。
 - 官网 `#download` 以正式版免费下载为主，`#beta` 保留邮件申请内测的入口。内测版目前最高可更新到 1.6.0。
 - 反馈邮箱为 `fanxu1218@hotmail.com`，QQ 群为 `591507333`。
 - 品牌画面为正式素材的网页排版，不作为应用实拍。文案未宣称与 Shadowrocket 官方存在关联。

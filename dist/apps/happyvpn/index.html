@@ -24,7 +24,8 @@
   <meta name="twitter:image:alt" content="HappyVPN，原生鸿蒙 VPN 与代理客户端，支持 31 种协议与连接类型。">
   <link rel="icon" href="../../assets/happyvpn/icon.png" type="image/png">
   <link rel="stylesheet" href="../../assets/manjia.css">
-  <link rel="stylesheet" href="../../assets/happyvpn.css?v=3d970ef8">
+  <link rel="stylesheet" href="../../assets/happyvpn.css?v=931f3c57">
+  <script defer src="../../assets/happyvpn-download.js"></script>
 </head>
 <body class="happyvpn vpn-landing">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -41,7 +42,7 @@
         </h1>
         <p class="vpn-description">HappyVPN 将代理、VPN 与虚拟组网集中在一个应用里。导入已有订阅，管理节点与策略组，并按规则分流。</p>
         <div class="vpn-actions">
-          <a class="button button-primary" href="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载 <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#download" data-appgallery="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载 <span aria-hidden="true">↓</span></a>
           <a class="button button-secondary" href="#protocols">查看全部协议 <span aria-hidden="true">↓</span></a>
         </div>
         <p class="vpn-release">正式版目前仅在中国大陆以外的地区上架。<br>内测版目前最高可更新到 1.6.0。<a href="#beta">申请内测</a></p>
@@ -99,9 +100,19 @@
       <div class="download-inner wrap">
         <div class="download-intro">
           <h2 id="download-title">下载 HappyVPN</h2>
-          <p>正式版目前仅在中国大陆以外的地区上架。如未自动打开应用详情页，请在鸿蒙设备的华为应用市场搜索 <strong>HappyVPN</strong>。</p>
-          <div class="download-actions">
-            <a class="button button-primary" href="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载 <span aria-hidden="true">↗</span></a>
+          <p>正式版目前仅在中国大陆以外的地区上架。</p>
+          <div id="market-guide" class="market-guide">
+            <img src="../../assets/happyvpn/appgallery.png" width="510" height="510" alt="HappyVPN 华为应用市场下载二维码">
+            <div>
+              <h3>用鸿蒙设备扫码下载</h3>
+              <p>也可以在华为应用市场搜索 <strong>HappyVPN</strong>，免费下载正式版。</p>
+            </div>
+          </div>
+          <div id="market-direct" hidden>
+            <div class="download-actions">
+              <a class="button button-primary" href="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="vpn-release">如未打开详情页，请在华为应用市场搜索 <strong>HappyVPN</strong>。</p>
           </div>
           <h3 class="download-sponsor-title">友情赞助</h3>
           <div class="download-actions">
