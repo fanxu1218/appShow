@@ -7,6 +7,9 @@ if (harmony && Number(harmony[1]) >= 5) {
     link.href = link.dataset.appgallery;
     link.querySelector('[aria-hidden]').textContent = '↗';
   }
+  for (const note of document.querySelectorAll('[data-appgallery-note]')) {
+    note.hidden = false;
+  }
   const guide = document.getElementById('market-guide');
   const direct = document.getElementById('market-direct');
   if (guide && direct) {
