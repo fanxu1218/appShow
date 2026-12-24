@@ -51,7 +51,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 - 正式名称为 **HappyVPN**，定位为独立开发的纯鸿蒙网络代理客户端。
 - [华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket)，目前仅在中国大陆以外的地区上架。
-- 下载区位于 `dist/apps/happyvpn/index.html#download`，保留 `#beta` 以兼容已分享的链接。
+- 官网 `#download` 以正式版免费下载为主，`#beta` 保留邮件申请内测的入口。内测版目前最高可更新到 1.6.0。
 - 反馈邮箱为 `fanxu1218@hotmail.com`，QQ 群为 `591507333`。
 - 品牌画面为正式素材的网页排版，不作为应用实拍。文案未宣称与 Shadowrocket 官方存在关联。
 

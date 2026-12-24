@@ -69,6 +69,7 @@
 }
 
 .vpn-release { margin-top: 14px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.vpn-release a, .vpn-landing .faq-list a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
 .vpn-artwork {
   position: relative;
@@ -176,6 +177,8 @@
 
 .download-sponsor-title { margin-top: 30px; font-size: 19px; font-weight: 650; }
 .download-contact h3 { font-size: 18px; font-weight: 650; }
+.download-contact .download-actions { margin-top: 16px; }
+.download-contact .download-actions + h3 { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
 
 .download-community {
   display: flex;
