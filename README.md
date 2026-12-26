@@ -1,12 +1,16 @@
 # AppShow
 
-fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个应用拥有独立介绍页；目前收录 **漫架（SeeComics）** 与 **HappyVPN**。
+fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个应用拥有独立介绍页；目前收录 **漫架（SeeComics）** 与 **HappyVPN**，并提供 **数独园地** 的技术支持和隐私政策。
 
 ## 内容与目录
 
 ```text
 dist/
   index.html                 应用展示首页
+  apps/sudoku/index.html     数独园地技术支持与联系邮箱
+  apps/sudoku/privacy/        数独园地隐私政策（简中、繁中、英文、日文）
+  assets/sudoku.css           支持页和隐私页共用的响应式布局
+  assets/sudoku/icon.png      数独园地 iOS 版应用图标
   apps/manjia/index.html     漫架介绍、真实界面、下载状态与常见问题
   apps/happyvpn/index.html   HappyVPN 介绍与华为应用市场下载入口
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
@@ -73,6 +77,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 网站使用 GitHub Pages，发布目录为 `dist/`：
 
 - 首页：https://fanxu1218.github.io/appShow/
+- 数独园地： [技术支持](https://fanxu1218.github.io/appShow/apps/sudoku/) · [隐私政策](https://fanxu1218.github.io/appShow/apps/sudoku/privacy/)
 - 漫架：https://fanxu1218.github.io/appShow/apps/manjia/
 - HappyVPN：https://fanxu1218.github.io/appShow/apps/happyvpn/
 - [发布工作流](https://github.com/fanxu1218/appShow/actions/workflows/deploy-pages.yml)
