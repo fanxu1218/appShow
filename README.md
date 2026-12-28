@@ -14,7 +14,7 @@ dist/
   apps/manjia/index.html     漫架介绍、真实界面、下载状态与常见问题
   apps/happyvpn/index.html   HappyVPN 介绍与华为应用市场下载入口
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
-  assets/happyvpn-download.js  HappyVPN 扫码下载与鸿蒙应用市场直达
+  assets/happyvpn-download.js  首页和 HappyVPN 页的鸿蒙应用市场直达逻辑
   assets/manjia.css          站点共用的暖白视觉基础与漫架介绍页布局
   assets/home.css            应用目录首页布局和响应式样式
   assets/site.css            原版页面样式，保留历史兼容
@@ -44,7 +44,8 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 - Windows 已发布：[Microsoft Store](https://apps.microsoft.com/detail/9n62c3shvr6n?hl=zh-CN&gl=US)。
 - Android 已发布：[Google Play](https://play.google.com/store/apps/details?id=com.fanxu.seecomics)。Android TV 的发布状态单独记录。
-- 鸿蒙版开放邮件封测申请，入口位于 `dist/apps/manjia/index.html#beta`，通过邮件邀请加入。
+- 鸿蒙已发布：[华为应用市场 · 漫架阅读](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)，支持 HarmonyOS 5 及以上的手机、平板和电脑。商店名称和设备范围已于 2026-12-28 核对。
+- 鸿蒙下载区为 `apps/manjia/#harmonyos`，旧的 `#beta` 链接仍可定位到正式版。更换商店链接时同步更新首页的 `data-appgallery`、介绍页两处直链及 `dist/assets/manjia/appgallery.png`，并解码核对二维码。
 - macOS、iOS、iPadOS、Android TV、Apple TV 尚未发布，不提供占位下载链接。
 - Xbox 已由所有者明确纳入上架计划，目前尚未发布，不将 Windows 商店链接当作 Xbox 下载入口。
 - 多平台适配不等于各平台已上架，也不代表云端自动同步。
