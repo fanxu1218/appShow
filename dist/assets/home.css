@@ -125,12 +125,15 @@
   .next-inner > p br { display: none; }
 }
 
-@media (max-width: 370px) {
+@media (max-width: 420px) {
   .studio-brand { gap: 8px; }
   .studio-brand img { width: 30px; height: 30px; }
   .studio-brand strong { font-size: 21px; }
   .home .site-header { gap: 10px; }
   .home .site-header nav { gap: 12px; font-size: 13px; }
+}
+
+@media (max-width: 370px) {
   .home .hero-kicker { gap: 9px; }
   .home .hero-kicker::before, .home .hero-kicker::after { width: 16px; }
   .catalog-heading { display: block; }

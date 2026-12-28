@@ -250,6 +250,12 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
   .site-footer p { width: 100%; order: 1; }
 }
 
+@media (max-width: 420px) {
+  .product .site-header { gap: 8px; }
+  .product .site-header nav { gap: 10px; font-size: 13px; }
+  .product .site-header .nav-download { padding-inline: 9px; }
+}
+
 @media (max-width: 370px) {
   .site-header nav { gap: 13px; }
   .nav-platform { display: none; }

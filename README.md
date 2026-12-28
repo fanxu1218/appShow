@@ -1,6 +1,6 @@
 # AppShow
 
-fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个应用拥有独立介绍页；目前收录 **漫架（SeeComics）** 与 **HappyVPN**，并提供 **数独园地** 的技术支持和隐私政策。
+fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个应用拥有独立介绍页；目前收录 **漫架阅读（SeeComics）** 与 **HappyVPN**，并提供 **数独园地** 的技术支持和隐私政策。
 
 ## 内容与目录
 
@@ -11,16 +11,16 @@ dist/
   apps/sudoku/privacy/        数独园地隐私政策（简中、繁中、英文、日文）
   assets/sudoku.css           支持页和隐私页共用的响应式布局
   assets/sudoku/icon.png      数独园地 iOS 版应用图标
-  apps/manjia/index.html     漫架介绍、真实界面、下载状态与常见问题
+  apps/manjia/index.html     漫架阅读介绍、真实界面、下载状态与常见问题
   apps/happyvpn/index.html   HappyVPN 介绍与华为应用市场下载入口
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
   assets/happyvpn-download.js  首页和 HappyVPN 页的鸿蒙应用市场直达逻辑
-  assets/manjia.css          站点共用的暖白视觉基础与漫架介绍页布局
+  assets/manjia.css          站点共用的暖白视觉基础与漫架阅读介绍页布局
   assets/home.css            应用目录首页布局和响应式样式
   assets/site.css            原版页面样式，保留历史兼容
   assets/site.js             截图切换（键盘及无 JavaScript 降级）
   assets/favicon.svg         AppShow 标识
-  assets/manjia/             漫架品牌与商店截图
+  assets/manjia/             漫架阅读品牌与商店截图
   assets/happyvpn/           HappyVPN 正式图标与品牌素材
 ```
 
@@ -34,11 +34,11 @@ dist/
 python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```
 
-访问 `http://127.0.0.1:4173/`，漫架独立页面为 `http://127.0.0.1:4173/apps/manjia/`。纯静态网站无需安装依赖或编译。
+访问 `http://127.0.0.1:4173/`，漫架阅读独立页面为 `http://127.0.0.1:4173/apps/manjia/`。纯静态网站无需安装依赖或编译。
 
 ## 平台发布状态
 
-### 漫架
+### 漫架阅读
 
 按所有者确认的信息更新；Android 的 Google Play 公开页面已核对（2026-10-14）：
 
@@ -79,7 +79,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 - 首页：https://fanxu1218.github.io/appShow/
 - 数独园地： [技术支持](https://fanxu1218.github.io/appShow/apps/sudoku/) · [隐私政策](https://fanxu1218.github.io/appShow/apps/sudoku/privacy/)
-- 漫架：https://fanxu1218.github.io/appShow/apps/manjia/
+- 漫架阅读：https://fanxu1218.github.io/appShow/apps/manjia/
 - HappyVPN：https://fanxu1218.github.io/appShow/apps/happyvpn/
 - [发布工作流](https://github.com/fanxu1218/appShow/actions/workflows/deploy-pages.yml)
 

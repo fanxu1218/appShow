@@ -20,9 +20,9 @@
 
 2026-11-05 介绍页改版复用原始 Logo 与应用截图，宣传插画不再用于介绍页首屏。新增 `windows.svg`、`android.svg` 来自 [Simple Icons v11.15.0](https://github.com/simple-icons/simple-icons/tree/11.15.0/icons)，按 CC0-1.0 分发；平台名称及标识属于各自权利方。图标在本地提供，页面不依赖外部图标或字体服务。
 
-同日首页风格统一复用既有 `favicon.svg`、漫架 Logo 和 Windows 书架截图，移除首页插画海报与装饰色带，未新增图片或第三方素材。旧插画文件保留用于历史兼容。
+同日首页风格统一复用既有 `favicon.svg`、漫架阅读 Logo 和 Windows 书架截图，移除首页插画海报与装饰色带，未新增图片或第三方素材。旧插画文件保留用于历史兼容。
 
-2026-12-28 漫架鸿蒙版正式上线，`dist/assets/manjia/harmonyos.svg` 沿用同一套 [Simple Icons v11.15.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/harmonyos.svg) 平台图标。`dist/assets/manjia/appgallery.png` 为本地生成的二维码，直接指向[华为应用市场的漫架阅读详情页](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)。
+2026-12-28 漫架阅读鸿蒙版正式上线，`dist/assets/manjia/harmonyos.svg` 沿用同一套 [Simple Icons v11.15.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/harmonyos.svg) 平台图标。`dist/assets/manjia/appgallery.png` 为本地生成的二维码，直接指向[华为应用市场的漫架阅读详情页](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)。
 
 ## 2026-11-27 HappyVPN
 
