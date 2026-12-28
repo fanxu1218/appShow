@@ -46,7 +46,7 @@
 .app-values { display: flex; flex-wrap: wrap; list-style: none; padding: 0; margin: 19px 0 0; gap: 8px 14px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .app-values li + li { border-left: 1px solid var(--line); padding-left: 14px; }
 .availability { font-size: 14px; color: #4e6851; line-height: 1.8; margin-top: 19px; }
-.availability a[data-appgallery] { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+.availability a { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
 .app-link { margin-top: 23px; min-width: 164px; min-height: 50px; padding: 12px 24px; font-size: 16px; border-radius: 9px; }
 .app-preview { display: block; transition: border-color .18s ease; }
 .app-preview:hover { border-color: #aeb0a5; }

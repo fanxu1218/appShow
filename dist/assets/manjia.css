@@ -56,9 +56,9 @@ img { display: block; max-width: 100%; height: auto; }
 .hero h1 { margin-top: 24px; font-size: clamp(48px, 7.8vw, 92px); line-height: 1.2; letter-spacing: -3.5px; font-weight: 800; }
 .accent { color: var(--accent); }
 .hero-description { margin: 23px auto 0; max-width: 700px; font-size: 21px; line-height: 1.8; color: var(--muted); }
-.hero-actions { display: flex; justify-content: center; gap: 24px; margin-top: 35px; }
+.hero-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; max-width: 1120px; margin: 35px auto 0; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 58px; padding: 14px 28px; border: 1px solid var(--ink); border-radius: 11px; font-size: 20px; font-weight: 600; line-height: 1.4; transition: background .18s ease, border-color .18s ease; }
-.hero-actions .button { flex: 0 1 282px; padding-inline: 16px; }
+.hero-actions .button { padding-inline: 10px; }
 .button img { width: 25px; height: 25px; flex-shrink: 0; }
 .button-primary { background: var(--ink); color: white; }
 .button-primary img { filter: invert(1); }
@@ -125,15 +125,15 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
 .platform-available h3 { font-size: 28px; letter-spacing: -.5px; margin-top: 24px; font-weight: 600; }
 .platform-available p { font-size: 16px; line-height: 1.8; color: var(--muted); margin-top: 10px; }
 .platform-available .button { display: flex; font-size: 16px; min-height: 50px; margin-top: 25px; }
-.platform-harmony { grid-column: 1 / -1; }
-.harmony-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.harmony-content > div { flex: 1; max-width: 382px; }
-.harmony-qr { text-align: center; color: var(--muted); font-size: 14px; margin-inline: 5%; }
-.harmony-qr img { width: 180px; border-radius: 8px; margin-bottom: 8px; }
+.platform-scan { grid-column: 1 / -1; }
+.store-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.store-content > div { flex: 1; max-width: 382px; }
+.store-qr { text-align: center; color: var(--muted); font-size: 14px; margin-inline: 5%; }
+.store-qr img { width: 180px; border-radius: 8px; margin-bottom: 8px; }
 .pending-heading { margin-top: 52px; padding-bottom: 18px; border-bottom: 1px solid #d4d4cb; display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
 .pending-heading h3 { font-size: 18px; font-weight: 600; }
 .pending-heading p { font-size: 14px; color: var(--muted); }
-.pending-grid { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 30px; }
+.pending-grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 30px; }
 .platform-pending { padding-block: 23px; border-bottom: 1px solid #d4d4cb; }
 .platform-pending h3 { font-size: 18px; font-weight: 550; line-height: 1.7; }
 .platform-pending p { font-size: 14px; line-height: 1.8; color: var(--muted); margin-top: 5px; }
@@ -158,14 +158,17 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
   .hero-actions { margin-top: 32px; }
 }
 
+@media (max-width: 1120px) {
+  .hero-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 584px; gap: 14px; }
+}
+
 @media (max-width: 900px) {
   .wrap { width: calc(100% - 56px); }
   .site-header nav { gap: 26px; }
   .hero-description { font-size: 18px; }
-  .hero-actions { gap: 12px; }
-  .hero-actions .button { min-width: 0; flex: 1; font-size: 16px; padding-inline: 8px; gap: 8px; }
+  .hero-actions .button { font-size: 17px; gap: 10px; }
   .platform-available .button { padding-inline: 10px; }
-  .harmony-qr { margin-inline: 0; }
+  .store-qr { margin-inline: 0; }
   .local-inner { width: calc(100% - 56px); grid-template-columns: .8fr 1.2fr; gap: 25px; }
   .local-inner h2 { font-size: 36px; }
   .local-details { padding-left: 36px; }
@@ -193,11 +196,11 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
   .hero-kicker::before, .hero-kicker::after { width: 23px; }
   .hero h1 { font-size: clamp(35px, 8.8vw, 54px); letter-spacing: -1.5px; line-height: 1.35; margin-top: 24px; }
   .hero-description { font-size: 16px; max-width: 320px; margin-top: 20px; }
-  .hero-actions { flex-direction: column; max-width: 380px; margin: 25px auto 0; }
-  .hero-actions .button { font-size: 15px; min-height: 50px; padding: 13px 10px; border-radius: 8px; }
+  .hero-actions { max-width: 460px; gap: 10px; margin-top: 25px; }
+  .hero-actions .button { font-size: 14px; gap: 6px; min-height: 50px; padding: 12px 4px; border-radius: 8px; }
   .button img { width: 20px; height: 20px; }
   .store-note { font-size: 13px; margin-top: 13px; }
-  .scan-link, .harmony-qr { display: none; }
+  .scan-link, .store-qr { display: none; }
   .showcase { padding-bottom: 33px; }
   .gallery-frame { border-radius: 8px; }
   .gallery-caption { font-size: 12px; margin-top: 12px; }
@@ -237,11 +240,11 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
   .platform-available h3 { font-size: 25px; margin-top: 17px; }
   .platform-available p { font-size: 15px; }
   .platform-available .button { margin-top: 20px; }
-  .harmony-content { display: block; }
-  .harmony-content > div { max-width: none; }
+  .store-content { display: block; }
+  .store-content > div { max-width: none; }
   .pending-heading { display: block; margin-top: 36px; }
   .pending-heading p { margin-top: 8px; }
-  .pending-grid { grid-template-columns: 1fr 1fr; gap: 0 22px; }
+  .pending-grid { grid-template-columns: 1fr; }
   .platform-pending h3 { font-size: 17px; }
   .platform-pending p { font-size: 13px; }
   .faq-section { grid-template-columns: 1fr; gap: 28px; }
@@ -257,6 +260,8 @@ h2 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.4; font-weight: 650; le
 }
 
 @media (max-width: 370px) {
+  .hero-actions { grid-template-columns: 1fr; }
+  .platform-available h3 { font-size: 22px; }
   .site-header nav { gap: 13px; }
   .nav-platform { display: none; }
   .device-stage { height: 285px; gap: 18px; padding: 20px; }

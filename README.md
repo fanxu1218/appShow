@@ -46,7 +46,9 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 - Android 已发布：[Google Play](https://play.google.com/store/apps/details?id=com.fanxu.seecomics)。Android TV 的发布状态单独记录。
 - 鸿蒙已发布：[华为应用市场 · 漫架阅读](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)，支持 HarmonyOS 5 及以上的手机、平板和电脑。商店名称和设备范围已于 2026-12-28 核对。
 - 鸿蒙下载区为 `apps/manjia/#harmonyos`，旧的 `#beta` 链接仍可定位到正式版。更换商店链接时同步更新首页的 `data-appgallery`、介绍页两处直链及 `dist/assets/manjia/appgallery.png`，并解码核对二维码。
-- macOS、iOS、iPadOS、Android TV、Apple TV 尚未发布，不提供占位下载链接。
+- iOS、iPadOS 和 Apple TV 已在海外 App Store 上架，中国大陆区暂未上架。2026-12-28 核对 [美区 SeeComics](https://apps.apple.com/us/app/seecomics/id6848156887) 和 [港区漫架閱讀](https://apps.apple.com/hk/app/%E6%BC%AB%E6%9E%B6%E9%96%B1%E8%AE%80/id6848156887)，应用 ID 为 `6848156887`。
+- Apple 设备的下载区为 `apps/manjia/#ios`。更换链接时同步更新首页、介绍页首屏、下载区和 `dist/assets/manjia/appstore.png`，并解码核对二维码。
+- macOS 原生版、Android TV 尚未发布。App Store 中的 iPad 版 Mac 兼容性说明不代表独立 macOS 版本已上架。
 - Xbox 已由所有者明确纳入上架计划，目前尚未发布，不将 Windows 商店链接当作 Xbox 下载入口。
 - 多平台适配不等于各平台已上架，也不代表云端自动同步。
 - 不展示未确认的售价、发布日期、用户数量或评价；价格、地区和系统要求以商店页面为准。

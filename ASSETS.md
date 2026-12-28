@@ -24,6 +24,8 @@
 
 2026-12-28 漫架阅读鸿蒙版正式上线，`dist/assets/manjia/harmonyos.svg` 沿用同一套 [Simple Icons v11.15.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/harmonyos.svg) 平台图标。`dist/assets/manjia/appgallery.png` 为本地生成的二维码，直接指向[华为应用市场的漫架阅读详情页](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)。
 
+漫架阅读海外 App Store 入口使用 [Simple Icons v11.15.0 的 Apple 图标](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/apple.svg)，保存在 `dist/assets/manjia/apple.svg`。`dist/assets/manjia/appstore.png` 为本地生成的二维码，指向 [SeeComics 美区 App Store 详情页](https://apps.apple.com/us/app/seecomics/id6848156887)。
+
 ## 2026-11-27 HappyVPN
 
 HappyVPN 使用所有者 `HarmonyShadowrocket` 工程中已确认的 Liquid Cobalt 正式品牌素材，以下文件均原样复制；网页使用 CSS 排版，未生成或伪造应用界面。
