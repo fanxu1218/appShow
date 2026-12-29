@@ -2,6 +2,8 @@
 
 fanxu 的独立应用展示网站。首页是可扩展的应用目录，每个应用拥有独立介绍页；目前收录 **漫架阅读（SeeComics）** 与 **HappyVPN**，并提供 **数独园地** 的技术支持和隐私政策。
 
+[查看正式版下载](#正式版下载)
+
 ## 内容与目录
 
 ```text
@@ -36,17 +38,18 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 访问 `http://127.0.0.1:4173/`，漫架阅读独立页面为 `http://127.0.0.1:4173/apps/manjia/`。纯静态网站无需安装依赖或编译。
 
-## 平台发布状态
+## 正式版下载
 
 ### 漫架阅读
 
-按所有者确认的信息更新；Android 的 Google Play 公开页面已核对（2026-10-14）：
+| 已上架平台 | 商店下载 | 适用范围 |
+| --- | --- | --- |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9n62c3shvr6n?hl=zh-CN&gl=US) | Windows 版 |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.fanxu.seecomics) | Android 版 |
+| HarmonyOS | [华为应用市场](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics) | HarmonyOS 5 及以上的手机、平板和电脑 |
+| iOS、iPadOS、tvOS | [美区 App Store](https://apps.apple.com/us/app/seecomics/id6848156887) · [港区 App Store](https://apps.apple.com/hk/app/%E6%BC%AB%E6%9E%B6%E9%96%B1%E8%AE%80/id6848156887) | iPhone、iPad 和 Apple TV 已在海外上架，中国大陆区暂未上架 |
 
-- Windows 已发布：[Microsoft Store](https://apps.microsoft.com/detail/9n62c3shvr6n?hl=zh-CN&gl=US)。
-- Android 已发布：[Google Play](https://play.google.com/store/apps/details?id=com.fanxu.seecomics)。Android TV 的发布状态单独记录。
-- 鸿蒙已发布：[华为应用市场 · 漫架阅读](https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics)，支持 HarmonyOS 5 及以上的手机、平板和电脑。商店名称和设备范围已于 2026-12-28 核对。
-- 鸿蒙下载区为 `apps/manjia/#harmonyos`，旧的 `#beta` 链接仍可定位到正式版。更换商店链接时同步更新首页的 `data-appgallery`、介绍页两处直链及 `dist/assets/manjia/appgallery.png`，并解码核对二维码。
-- iOS、iPadOS 和 Apple TV 已在海外 App Store 上架，中国大陆区暂未上架。2026-12-28 核对 [美区 SeeComics](https://apps.apple.com/us/app/seecomics/id6848156887) 和 [港区漫架閱讀](https://apps.apple.com/hk/app/%E6%BC%AB%E6%9E%B6%E9%96%B1%E8%AE%80/id6848156887)，应用 ID 为 `6848156887`。
+- 鸿蒙下载区为 `apps/manjia/#harmonyos`。更换商店链接时同步更新首页的 `data-appgallery`、介绍页两处直链及 `dist/assets/manjia/appgallery.png`，并解码核对二维码。
 - Apple 设备的下载区为 `apps/manjia/#ios`。更换链接时同步更新首页、介绍页首屏、下载区和 `dist/assets/manjia/appstore.png`，并解码核对二维码。
 - macOS 原生版、Android TV 尚未发布。App Store 中的 iPad 版 Mac 兼容性说明不代表独立 macOS 版本已上架。
 - Xbox 已由所有者明确纳入上架计划，目前尚未发布，不将 Windows 商店链接当作 Xbox 下载入口。
@@ -58,7 +61,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ### HappyVPN
 
 - 正式名称为 **HappyVPN**，定位为独立开发的纯鸿蒙网络代理客户端。
-- [华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket)，目前仅在中国大陆以外的地区上架。
+- **正式版已在华为应用市场上架**，中国大陆以外的地区可直接免费下载和安装。[下载 HappyVPN](https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket)
 - 电脑端的下载按钮进入官网扫码区，鸿蒙设备可直接打开应用市场。更换商店链接时需同步更新两页的 `data-appgallery`、下载区直链和 `dist/assets/happyvpn/appgallery.png`，解码核对目标地址。
 - 应用目录和官网 `#download` 区域的「请我吃炸鸡」直接链接到 [爱发电主页](https://afdian.com/a/fanxu1218)，与正式版下载入口分开。
 - 反馈邮箱为 `fanxu1218@hotmail.com`，QQ 群为 `591507333`。
