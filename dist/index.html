@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/manjia.css">
-  <link rel="stylesheet" href="assets/home.css?v=b439cc56">
+  <link rel="stylesheet" href="assets/home.css?v=200a32c7">
   <script defer src="assets/happyvpn-download.js?v=e1f42517"></script>
 </head>
 <body class="home">
@@ -32,14 +32,27 @@
       <h1 id="home-title">把热爱，<br>做成应用<span class="accent">。</span></h1>
       <p class="hero-description">把生活里的小小需求，做成认真好用的应用。</p>
       <div class="app-shortcuts">
-        <a href="apps/manjia/">
-          <img src="assets/manjia/icon.png" width="44" height="44" alt="">
-          <span><strong>漫架阅读</strong><small>iOS 已在海外上线</small></span>
-        </a>
-        <a href="apps/happyvpn/">
-          <img src="assets/happyvpn/icon.png" width="44" height="44" alt="">
-          <span><strong>HappyVPN</strong><small>纯鸿蒙 · 免费下载</small></span>
-        </a>
+        <div class="app-shortcut">
+          <a class="app-shortcut-title" href="apps/manjia/">
+            <img src="assets/manjia/icon.png" width="44" height="44" alt="">
+            <strong>漫架阅读</strong>
+          </a>
+          <div class="app-shortcut-actions">
+            <a class="button button-primary" href="apps/manjia/#harmonyos" data-appgallery="https://appgallery.huawei.com/app/detail?id=com.fanxu.seecomics">鸿蒙版下载 <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="https://apps.apple.com/us/app/seecomics/id6848156887" target="_blank" rel="noopener noreferrer" aria-describedby="manjia-appstore-region">iOS 版下载 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="app-shortcut-note" id="manjia-appstore-region">iOS 版已在海外 App Store 上架</p>
+        </div>
+        <div class="app-shortcut">
+          <a class="app-shortcut-title" href="apps/happyvpn/">
+            <img src="assets/happyvpn/icon.png" width="44" height="44" alt="">
+            <strong>HappyVPN</strong>
+          </a>
+          <div class="app-shortcut-actions">
+            <a class="button button-primary" href="apps/happyvpn/#download" data-appgallery="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket" aria-describedby="happyvpn-appgallery-region">华为应用市场免费下载 <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="app-shortcut-note" id="happyvpn-appgallery-region">目前仅在中国大陆以外的地区上架</p>
+        </div>
       </div>
     </section>
 

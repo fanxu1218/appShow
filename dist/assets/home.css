@@ -8,27 +8,44 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  max-width: 535px;
+  max-width: 680px;
   margin: 30px auto 0;
 }
-.app-shortcuts a {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+.app-shortcut {
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: #fff;
   text-align: left;
 }
-.app-shortcuts a:hover { border-color: #85877e; }
-.app-shortcuts img { width: 44px; height: 44px; border-radius: 10px; }
-.app-shortcuts strong, .app-shortcuts small { display: block; }
-.app-shortcuts strong { font-size: 19px; }
-.app-shortcuts small { margin-top: 4px; font-size: 13px; color: var(--muted); }
-@media (max-width: 520px) {
-  .app-shortcuts a { flex-direction: column; align-items: flex-start; padding: 13px; gap: 8px; }
-  .app-shortcuts small { line-height: 1.5; }
+.app-shortcut-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: fit-content;
+  font-size: 19px;
+}
+.app-shortcut-title:hover { color: var(--accent); }
+.app-shortcut-title img { flex-shrink: 0; border-radius: 10px; }
+.app-shortcut-actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+.app-shortcut-actions .button {
+  min-height: 44px;
+  padding: 8px 10px;
+  gap: 6px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+.app-shortcut-note { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+@media (max-width: 640px) {
+  .app-shortcuts { grid-template-columns: 1fr; }
+  .app-shortcut { padding: 13px; }
 }
 
 .catalog { padding-bottom: 76px; }
