@@ -16,6 +16,20 @@
 .vpn-landing .button-secondary { background: #fff; border-color: #aebce1; color: var(--ink); }
 .vpn-landing .button-secondary:hover { background: #eaf0ff; border-color: var(--accent); }
 
+.vpn-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  white-space: nowrap;
+}
+.vpn-language::before {
+  content: "";
+  width: 17px;
+  height: 17px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23304edb' stroke-width='1.65'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cellipse cx='12' cy='12' rx='4.4' ry='10'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 .vpn-hero {
   display: grid;
   grid-template-columns: 1fr 1.08fr;
@@ -31,6 +45,7 @@
   font-weight: 750;
   letter-spacing: -.06em;
 }
+.vpn-hero:lang(en) h1 { letter-spacing: -.04em; }
 
 .vpn-claim {
   display: block;
@@ -69,6 +84,24 @@
 }
 
 .vpn-release { margin-top: 14px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+.vpn-telegram {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.vpn-telegram strong { display: flex; align-items: center; gap: 7px; }
+.vpn-telegram strong::before, .telegram-links a::before {
+  content: "";
+  width: 21px;
+  height: 21px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%232aabee'/%3E%3Cpath fill='white' d='M5.3 11.5 18 6.6q1-.4.8.8l-2 10.2q-.2 1.1-1.2.4l-5-3.7 5.3-5.1q.4-.4-.2-.1L9 13.4l-3.7-1.1q-1.1-.4 0-.8'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.vpn-telegram a { padding-block: 12px; color: var(--accent); font-weight: 600; }
+.vpn-telegram a:hover, .telegram-links a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
 
 .vpn-artwork {
   position: relative;
@@ -192,6 +225,26 @@
 .market-guide p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .market-guide strong { color: var(--accent); }
 
+.telegram-links {
+  max-width: 440px;
+  margin-top: 20px;
+  border: 1px solid #d5deef;
+  border-radius: 16px;
+  background: #fff;
+}
+.telegram-links a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 16px 18px;
+}
+.telegram-links a + a { border-top: 1px solid var(--line); }
+.telegram-links a::before { grid-row: 1 / 3; width: 30px; height: 30px; }
+.telegram-links a::after { content: "↗" / ""; grid-column: 3; grid-row: 1 / 3; color: var(--accent); font-size: 20px; }
+.telegram-links strong { font-size: 15px; color: var(--accent); }
+.telegram-links span { grid-column: 2; color: var(--muted); font-size: 13px; line-height: 1.5; }
+
 .download-contact h3 { font-size: 18px; font-weight: 650; }
 .download-sponsor {
   display: flex;
@@ -229,7 +282,7 @@
   background: #ffffff90;
 }
 
-.download-community h4 { font-size: 15px; font-weight: 650; }
+.download-community h4 { margin: 0; font-size: 15px; font-weight: 650; }
 .download-community p { margin-top: 4px; color: var(--muted); font-size: 13px; }
 .download-community strong { color: var(--accent); font-size: clamp(19px, 2.3vw, 27px); font-variant-numeric: tabular-nums; }
 
@@ -276,7 +329,21 @@
 .vpn-footer a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .vpn-footer-meta { padding-block: 16px 20px; border-top: 1px solid #a8c2ff32; color: #c0cdea; font-size: 12px; }
 
+.notices { max-width: 760px; padding-block: clamp(32px, 6vw, 72px); }
+.notices h1 { font-size: clamp(30px, 6vw, 50px); }
+.notices h2 { font-size: clamp(20px, 4vw, 25px); letter-spacing: 0; }
+.notices section { margin-top: 24px; line-height: 1.8; }
+.notices section a:not(.button) { color: var(--accent); text-decoration: underline; text-underline-offset: .18em; }
+.notices code { overflow-wrap: anywhere; }
+.source-download { padding: clamp(16px, 4vw, 28px); border: 1px solid var(--line); border-radius: 16px; background: var(--soft); }
+.source-download p { margin-top: 10px; }
+.source-download .button { margin-top: 16px; white-space: normal; text-align: center; }
+.source-download dl { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+.source-download dd { margin: 0; }
+.notices ul { padding-inline-start: 1.3em; }
+
 @media (max-width: 760px) {
+  .happyvpn .nav-download span { display: none; }
   .vpn-hero, .download-inner { grid-template-columns: 1fr; gap: 28px; }
   .vpn-artwork { aspect-ratio: 1.62; }
   .vpn-flight { transform: scale(1.4); }
@@ -288,7 +355,8 @@
   .happyvpn .brand strong { font-size: 20px; }
   .happyvpn .brand img { width: 34px; height: 34px; }
   .happyvpn .site-header nav { gap: 14px; font-size: 13px; }
-  .happyvpn .nav-download span { display: none; }
+  .vpn-directory { display: none; }
+  .vpn-telegram { gap: 0 13px; }
   .vpn-hero h1 { font-size: clamp(28px, 7.4vw, 45px); }
   .vpn-description, .download-intro > p { font-size: 15px; }
   .vpn-actions, .download-actions { margin-top: 20px; }
@@ -304,10 +372,18 @@
   .vpn-actions .button { flex: 1 1 100%; }
 }
 
+@media (max-width: 460px), (min-width: 941px) and (max-width: 990px) {
+  .vpn-actions:lang(en) .button { flex: 1 1 100%; }
+}
+
 @media (max-width: 370px) {
   .happyvpn .site-header { height: auto; min-height: 76px; flex-wrap: wrap; gap: 8px; padding-block: 12px; }
   .happyvpn .brand strong { font-size: 18px; }
   .happyvpn .site-header nav { gap: 8px; font-size: 12px; }
   .happyvpn .site-header .nav-download { padding-inline: 9px; }
+  .vpn-language::before { display: none; }
+  .vpn-telegram { gap: 0 10px; font-size: 13px; }
+  .telegram-links a { padding: 14px 12px; column-gap: 9px; }
   .vpn-actions .button { padding-inline: 12px; gap: 8px; }
+  .download-sponsor .button:lang(en) { padding-inline: 8px; font-size: 14px; }
 }

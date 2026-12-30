@@ -14,7 +14,8 @@ dist/
   assets/sudoku.css           支持页和隐私页共用的响应式布局
   assets/sudoku/icon.png      数独园地 iOS 版应用图标
   apps/manjia/index.html     漫架阅读介绍、真实界面、下载状态与常见问题
-  apps/happyvpn/index.html   HappyVPN 介绍与华为应用市场下载入口
+  apps/happyvpn/index.html   HappyVPN 中文介绍、下载与 Telegram 入口
+  apps/happyvpn/en/          HappyVPN 英文介绍与英文开源声明
   assets/happyvpn.css        HappyVPN 蓝色品牌页面与响应式布局
   assets/happyvpn-download.js  首页和 HappyVPN 页的鸿蒙应用市场直达逻辑
   assets/manjia.css          站点共用的暖白视觉基础与漫架阅读介绍页布局
@@ -62,7 +63,9 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 - 正式名称为 **HappyVPN**，定位为独立开发的纯鸿蒙网络代理客户端。
 - **正式版已在华为应用市场上架**，中国大陆以外的地区可直接免费下载和安装。[下载 HappyVPN](https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket)
-- 电脑端的下载按钮进入官网扫码区，鸿蒙设备可直接打开应用市场。更换商店链接时需同步更新两页的 `data-appgallery`、下载区直链和 `dist/assets/happyvpn/appgallery.png`，解码核对目标地址。
+- [中文页](https://fanxu1218.github.io/appShow/apps/happyvpn/)与[英文页](https://fanxu1218.github.io/appShow/apps/happyvpn/en/)通过顶部导航切换，各自使用独立的分享预览图。更新介绍、协议或开源声明时请同步两种语言。
+- 电脑端的下载按钮进入官网扫码区，鸿蒙设备可直接打开应用市场。更换商店链接时需同步更新目录首页和中英文介绍页的 `data-appgallery`、下载区直链和 `dist/assets/happyvpn/appgallery.png`，解码核对目标地址。
+- 中英文首屏和下载区均提供 Telegram 官方频道及交流群入口。更换邀请链接时请同步核对两页的两处入口。
 - 应用目录和官网 `#download` 区域的「请我吃炸鸡」直接链接到 [爱发电主页](https://afdian.com/a/fanxu1218)，与正式版下载入口分开。
 - 反馈邮箱为 `fanxu1218@hotmail.com`，QQ 群为 `591507333`。
 - 品牌画面为正式素材的网页排版，不作为应用实拍。文案未宣称与 Shadowrocket 官方存在关联。
