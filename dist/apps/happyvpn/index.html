@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HappyVPN · 31 种协议 · 纯鸿蒙 VPN 与代理客户端</title>
-  <meta name="description" content="HappyVPN 是纯鸿蒙 VPN 与代理客户端，涵盖 31 种协议与连接类型。可在华为应用市场免费下载，目前仅在中国大陆以外的地区上架。">
+  <meta name="description" content="HappyVPN 是纯鸿蒙 VPN 与代理客户端，涵盖 31 种协议与连接类型。华为应用市场版在中国大陆以外地区上架，鸿蒙 PC 侧载版可在 GitHub Releases 下载。">
   <meta name="theme-color" content="#f8faff">
   <link rel="canonical" href="https://fanxu1218.github.io/appShow/apps/happyvpn/">
   <link rel="alternate" hreflang="zh-CN" href="https://fanxu1218.github.io/appShow/apps/happyvpn/">
   <link rel="alternate" hreflang="en" href="https://fanxu1218.github.io/appShow/apps/happyvpn/en/">
   <meta property="og:title" content="HappyVPN · 31 种协议，原生鸿蒙体验">
-  <meta property="og:description" content="在华为应用市场免费下载 HappyVPN，管理已有订阅、节点与分流规则。目前仅在中国大陆以外的地区上架。">
+  <meta property="og:description" content="管理自备订阅、节点与分流规则。HappyVPN 提供华为应用市场版和鸿蒙 PC 侧载版。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
@@ -23,12 +23,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@fanxu1218">
   <meta name="twitter:title" content="HappyVPN · 31 种协议，原生鸿蒙体验">
-  <meta name="twitter:description" content="在华为应用市场免费下载 HappyVPN，管理已有订阅、节点与分流规则。目前仅在中国大陆以外的地区上架。">
+  <meta name="twitter:description" content="管理自备订阅、节点与分流规则。HappyVPN 提供华为应用市场版和鸿蒙 PC 侧载版。">
   <meta name="twitter:image" content="https://fanxu1218.github.io/appShow/assets/happyvpn/share-cover.jpg">
   <meta name="twitter:image:alt" content="HappyVPN，原生鸿蒙 VPN 与代理客户端，支持 31 种协议与连接类型。">
   <link rel="icon" href="../../assets/happyvpn/icon.png" type="image/png">
   <link rel="stylesheet" href="../../assets/manjia.css">
-  <link rel="stylesheet" href="../../assets/happyvpn.css?v=ece450a5">
+  <link rel="stylesheet" href="../../assets/happyvpn.css?v=6f826c97">
   <script defer src="../../assets/happyvpn-download.js?v=e1f42517"></script>
 </head>
 <body class="happyvpn vpn-landing">
@@ -52,9 +52,10 @@
         <p class="vpn-release" data-appgallery-note hidden><strong>请先连接代理节点</strong>，才能正常跳转。</p>
         <div class="vpn-actions">
           <a class="button button-primary" href="#download" data-appgallery="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载 <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="https://github.com/fanxu1218/HappVpnOpen/releases/latest">鸿蒙 PC 侧载版 <span aria-hidden="true">↗</span></a>
           <a class="button button-secondary" href="#protocols">查看全部协议 <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="vpn-release">正式版目前仅在中国大陆以外的地区上架。</p>
+        <p class="vpn-release">应用市场版目前仅在中国大陆以外的地区上架。</p>
         <nav class="vpn-telegram" aria-label="HappyVPN 官方 Telegram">
           <strong>Telegram</strong>
           <a href="https://t.me/HappyVPN_HarmonyOS" target="_blank" rel="noopener noreferrer">官方频道 <span aria-hidden="true">↗</span></a>
@@ -114,11 +115,12 @@
       <div class="download-inner wrap">
         <div class="download-intro">
           <h2 id="download-title">下载 HappyVPN</h2>
-          <p>正式版目前仅在中国大陆以外的地区上架。</p>
+          <h3>华为应用市场版</h3>
+          <p>在中国大陆以外的地区可免费下载。</p>
           <div id="market-guide" class="market-guide">
             <img src="../../assets/happyvpn/appgallery.png" width="510" height="510" alt="HappyVPN 华为应用市场下载二维码">
             <div>
-              <h3>用鸿蒙设备扫码下载</h3>
+              <h4>用鸿蒙设备扫码下载</h4>
               <p>请先在扫码设备上<strong>连接代理节点</strong>，再扫码打开应用详情页。</p>
               <p>也可以在华为应用市场搜索 <strong>HappyVPN</strong>，免费下载正式版。</p>
             </div>
@@ -130,6 +132,13 @@
             </div>
             <p class="vpn-release">如未打开详情页，请在华为应用市场搜索 <strong>HappyVPN</strong>。</p>
           </div>
+          <section class="download-pc" aria-labelledby="pc-download-title">
+            <h3 id="pc-download-title">鸿蒙 PC 侧载版</h3>
+            <p>适用于支持 Developer ID 本地安装的鸿蒙电脑。</p>
+            <div class="download-actions">
+              <a class="button button-secondary" href="https://github.com/fanxu1218/HappVpnOpen/releases/latest">GitHub Releases 下载与安装说明 <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
           <div class="telegram-links">
             <a href="https://t.me/HappyVPN_HarmonyOS" target="_blank" rel="noopener noreferrer">
               <strong>Telegram 官方频道</strong><span>获取版本更新、内测通知和使用教程</span>
@@ -161,8 +170,8 @@
     <section class="faq-section section wrap" aria-labelledby="faq-title">
       <h2 id="faq-title">下载常见问题</h2>
       <div class="faq-list">
-        <details><summary>如何下载 HappyVPN？</summary><p>在兼容的鸿蒙设备上打开华为应用市场，搜索「HappyVPN」，点击「安装」即可免费下载。</p></details>
-        <details><summary>为什么在华为应用市场搜不到 HappyVPN？</summary><p>HappyVPN 正式版目前仅在中国大陆以外的地区上架。请确认应用市场的服务地区和设备兼容性。</p></details>
+        <details><summary>如何安装应用市场版？</summary><p>在兼容的鸿蒙设备上打开华为应用市场，搜索「HappyVPN」，点击「安装」即可免费下载。</p></details>
+        <details><summary>为什么在华为应用市场搜不到 HappyVPN？</summary><p>HappyVPN 应用市场版目前仅在中国大陆以外的地区上架。请确认应用市场的服务地区和设备兼容性。</p></details>
         <details><summary>HappyVPN 与 Shadowrocket 是什么关系？</summary><p>HappyVPN 是独立开发的纯鸿蒙网络代理客户端，采用熟悉的配置、节点与规则管理方式，并非 Shadowrocket 的官方版本。</p></details>
       </div>
     </section>
